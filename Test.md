@@ -1,3 +1,0 @@
-Welcome to the blockchain wiki!
-Blockchain applications are here; we are no longer speculating when and where blockchain solutions will be implemented.  IBM has launched an enterprise level blockchain solution and R3 Corda will follow early this year.  JPMorgan’s Quorum continues to lead conversation has a public source option.  
-Now that these platforms are being launched, the question becomes, how will the different blockchains interact with each other.  An important concept to understand during the first half of 2018 is “Interoperability”.  This is the ability for different blockchain platforms to work with together.  Interledger is a tool that allows developers to code money transfers and transfer the funds across multiple ledgers or blockchains.  
